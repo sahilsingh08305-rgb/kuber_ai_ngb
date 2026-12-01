@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Production build
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Editor & OS files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# Vite & TypeScript cache
+.vite/
+*.tsbuildinfo
+
+# User uploads and private financial documents
+uploads/
+backend/uploads/
+frontend/uploads/
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+# Databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.dump
+*.bak
+# Logs and temporary files
+*.log
+# Private payment receipt test images
+backend/tests/fixtures/payment_receipts/
+# Cropped receipt screenshots
+backend/scripts/*.png
